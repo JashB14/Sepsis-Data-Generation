@@ -1,0 +1,41 @@
+
+:root{
+  --bg: #f7f9fb;
+  --card: #ffffff;
+  --muted: #6b7280;
+  --text: #061224;
+  --accent: #005EB8;
+  --success: #16a34a;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+  --glass: rgba(255,255,255,0.6);
+}
+
+html, body {
+  background: var(--bg);
+  font-family: 'Inter', 'Segoe UI', Roboto, Arial, sans-serif;
+  color: var(--text);
+}
+
+.header-row{ padding: 18px 0; }
+
+.kpi-grid{ gap: 0.8rem; }
+.kpi-card{ border-radius: 10px; box-shadow: 0 6px 18px rgba(8,20,48,0.06); background: var(--card); padding:14px; }
+.kpi-title{ color:var(--muted); font-weight:600; font-size:0.88rem; }
+.kpi-value{ font-size:1.6rem; font-weight:800; margin-top:6px; }
+.kpi-sub{ font-size:0.82rem; color:var(--muted); }
+
+.section-title{ color:var(--text); font-weight:700; margin-bottom:0.6rem; }
+.card-muted{ color:var(--muted); }
+
+.process-btn{ text-align:left; width:100%; padding:12px; border-radius:8px; font-weight:700; }
+.process-btn .badge{ float:right; }
+
+.dash-footer{ color:var(--muted); padding:18px 0; text-align:center; }
+
+.table-wrapper{ max-height:420px; overflow:auto; }
+
+/* Responsive tweaks */
+@media (max-width: 768px){
+  .kpi-value{ font-size:1.25rem; }
+}

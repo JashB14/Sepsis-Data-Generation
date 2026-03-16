@@ -1,0 +1,22 @@
+Field,Type,Description
+hospital_id,string,Hospital identifier (H1–H6)
+encounter_id,string,Unique encounter ID per hospital
+ed_arrival_ts,datetime,Emergency Department arrival timestamp
+triage_start_ts,datetime,Start of triage
+triage_complete_ts,datetime,End of triage
+sepsis_recognition_source,string,"Recognition pathway (BPA, Triage, OrderSet)"
+sepsis_recognition_ts,datetime,Timestamp when sepsis was recognized
+present_on_arrival,string (Y/N),Sepsis present on arrival to ED (POA) using early-window <=6h
+shock_flag,string (Y/N),Whether patient developed septic shock during ED
+shock_definition_source,string,Shock defined by Pressors and/or Lactate>=4
+shock_ts,datetime,Timestamp of shock identification (if any)
+lactate_value_first,float,First lactate measurement (mmol/L)
+lactate_ge_4_flag,string (Y/N),Flag if initial lactate >= 4 mmol/L (SEP-1 threshold)
+vasopressors_used,string (Y/N),Simulated vasopressor use during ED (proxy for SEP-1 shock)
+abx_order_ts,datetime,Timestamp of first antibiotic order
+abx_given_at_recognition,string (Y/N),Antibiotics given within 15 minutes of recognition (binary)
+progression_to_shock_inED,string (Y/N),Progression to shock >=4h after triage (ED timeframe)
+disposition,string,"ED disposition (Admit, Obs, Discharge)"
+age_band,string,Patient age group
+sex,string,M/F
+cci_band,string,Charlson Comorbidity Index band
